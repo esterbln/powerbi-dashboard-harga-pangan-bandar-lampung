@@ -87,7 +87,7 @@ Dashboard monitoring harga pangan memiliki beberapa komponen visualisasi, yaitu:
 
 ## 7. Hasil Visualisasi Dashboard
 
-![Dashboard Monitoring Harga Pangan Kota Bandar Lampung](images/dashboard_preview.png)
+![Dashboard Monitoring Harga Pangan Kota Bandar Lampung](images/dashboard_preview.png.png)
 
 Dashboard ini menyajikan informasi harga pangan dalam bentuk visualisasi yang saling terintegrasi. Pengguna dapat mengeksplorasi data berdasarkan tanggal, komoditas, dan lokasi pasar sehingga proses pemantauan dan perbandingan harga menjadi lebih mudah.
 
