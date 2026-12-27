@@ -1,6 +1,6 @@
 # Dashboard Monitoring Harga Pangan Pokok Kota Bandar Lampung
 
-Proyek visualisasi data menggunakan **Microsoft Power BI** untuk memantau dan menganalisis perkembangan harga bahan pangan pokok di berbagai pasar tradisional Kota Bandar Lampung.
+Proyek analisis dan visualisasi data menggunakan **Microsoft Power BI** untuk memantau dan menganalisis perkembangan harga bahan pangan pokok di berbagai pasar tradisional Kota Bandar Lampung.
 
 ## 1. Gambaran Umum Proyek
 
@@ -8,7 +8,13 @@ Proyek ini bertujuan untuk mengolah dan memvisualisasikan data harga pangan poko
 
 Dashboard ini dikembangkan dengan memanfaatkan data yang diperoleh dari SIAGABAPOK (Sistem Informasi Harga Bahan Pokok) Bandar Lampung.
 
-## 2. Tujuan Proyek
+## 2. Konteks Pengerjaan Proyek
+
+Proyek ini merupakan salah satu proyek yang dikerjakan selama mengikuti program **Merdeka Belajar Kampus Merdeka (MBKM) di Dinas Komunikasi, Informatika, dan Statistik (Diskominfotik) Provinsi Lampung**.
+
+Dalam pengerjaannya, proyek ini berfokus pada penerapan keterampilan pengolahan, analisis, dan visualisasi data menggunakan Microsoft Power BI. Proses pengerjaan mencakup pengumpulan data, pembersihan dan transformasi data, pemodelan data, hingga pengembangan dashboard interaktif untuk menyajikan informasi harga pangan pokok di Kota Bandar Lampung.
+
+## 3. Tujuan Proyek
 
 - Memantau perkembangan harga bahan pangan pokok di berbagai pasar Kota Bandar Lampung.
 - Membandingkan harga rata-rata komoditas antar pasar.
@@ -16,7 +22,7 @@ Dashboard ini dikembangkan dengan memanfaatkan data yang diperoleh dari SIAGABAP
 - Menampilkan persebaran lokasi pasar berdasarkan koordinat geografis.
 - Menyajikan informasi harga pangan melalui visualisasi dashboard yang interaktif dan informatif.
 
-## 3. Sumber Data
+## 4. Sumber Data
 
 Data yang digunakan dalam proyek ini diperoleh dari:
 
@@ -39,7 +45,7 @@ Terdapat delapan komoditas bahan pangan yang digunakan dalam analisis:
 7. Telur
 8. Tomat
 
-## 4. Tools yang Digunakan
+## 5. Tools yang Digunakan
 
 | Tools | Kegunaan |
 |---|---|
@@ -47,7 +53,7 @@ Terdapat delapan komoditas bahan pangan yang digunakan dalam analisis:
 | Power Query | Ekstraksi, pembersihan, dan transformasi data |
 | Microsoft Power BI | Pemodelan data dan pembuatan visualisasi dashboard |
 
-## 5. Tahapan Pengolahan Data
+## 6. Tahapan Pengolahan Data
 
 Proses pengolahan data dilakukan melalui beberapa tahapan berikut:
 
@@ -72,7 +78,7 @@ Proses pengolahan data dilakukan melalui beberapa tahapan berikut:
 7. **Visualisasi Data (Data Visualization)**  
    Mengembangkan dashboard interaktif menggunakan Microsoft Power BI untuk menyajikan informasi dan hasil analisis harga pangan.
 
-## 6. Fitur Dashboard
+## 7. Fitur Dashboard
 
 Dashboard monitoring harga pangan memiliki beberapa komponen visualisasi, yaitu:
 
@@ -80,18 +86,18 @@ Dashboard monitoring harga pangan memiliki beberapa komponen visualisasi, yaitu:
 - **Filter Komoditas:** Memudahkan pengguna memilih komoditas pangan yang ingin dianalisis.
 - **Filter Nama Pasar:** Memungkinkan pengguna melihat informasi harga berdasarkan pasar tertentu.
 - **Grafik Perbandingan Harga:** Menampilkan perbandingan harga komoditas antar pasar.
-- **Indikator Harga Tertinggi:** Menampilkan komoditas dengan harga tertinggi berdasarkan data dan filter yang dipilih.
-- **Indikator Harga Terendah:** Menampilkan komoditas dengan harga terendah berdasarkan data dan filter yang dipilih.
-- **Peta Persebaran Pasar:** Menampilkan lokasi pasar di Kota Bandar Lampung berdasarkan koordinat latitude dan longitude.
+- **Indikator Harga Tertinggi:** Menampilkan harga tertinggi berdasarkan data dan filter yang dipilih.
+- **Indikator Harga Terendah:** Menampilkan harga terendah berdasarkan data dan filter yang dipilih.
+- **Peta Persebaran Pasar:** Menampilkan lokasi pasar di Kota Bandar Lampung berdasarkan koordinat geografis (latitude dan longitude).
 - **Tabel Detail Harga:** Menyajikan informasi tanggal, komoditas, nama pasar, dan harga.
 
-## 7. Hasil Visualisasi Dashboard
+## 8. Hasil Visualisasi Dashboard
 
-![Dashboard Monitoring Harga Pangan Kota Bandar Lampung](images/dashboard_preview.png.png)
+![Dashboard Monitoring Harga Pangan Kota Bandar Lampung](images/dashboard_preview.png)
 
 Dashboard ini menyajikan informasi harga pangan dalam bentuk visualisasi yang saling terintegrasi. Pengguna dapat mengeksplorasi data berdasarkan tanggal, komoditas, dan lokasi pasar sehingga proses pemantauan dan perbandingan harga menjadi lebih mudah.
 
-## 8. Insight yang Dihasilkan
+## 9. Insight yang Dihasilkan
 
 Berdasarkan visualisasi yang dikembangkan, dashboard dapat digunakan untuk:
 
@@ -101,10 +107,10 @@ Berdasarkan visualisasi yang dikembangkan, dashboard dapat digunakan untuk:
 - Mengetahui persebaran lokasi pasar di Kota Bandar Lampung.
 - Mendukung pemantauan harga pangan melalui penyajian informasi berbasis data.
 
-## 9. Struktur Repository
+## 10. Struktur Repository
 
 ```text
-dashboard-harga-pangan-bandar-lampung/
+powerbi-dashboard-harga-pangan-bandar-lampung/
 │
 ├── dataset/
 │   └── data_harga_pangan_januari_2025.xlsx
@@ -122,7 +128,7 @@ dashboard-harga-pangan-bandar-lampung/
 └── README.md
 ```
 
-## 10. Kompetensi yang Dikembangkan
+## 11. Kompetensi yang Dikembangkan
 
 Melalui proyek ini, beberapa kompetensi yang diterapkan dan dikembangkan meliputi:
 
@@ -135,12 +141,12 @@ Melalui proyek ini, beberapa kompetensi yang diterapkan dan dikembangkan meliput
 - Visualisasi Data (Data Visualization)
 - Pengembangan Dashboard Interaktif (Dashboard Development)
 
-## 11. Informasi Pembuat
+## 12. Informasi Pembuat
 
 **Ester Belen Wijaya**  
 Mahasiswa Sistem Informasi | Aspiring Data Analyst
 
-Proyek ini merupakan bagian dari proses pembelajaran dan pengembangan keterampilan di bidang analisis data, khususnya dalam mengolah data mentah menjadi informasi yang lebih bermakna melalui visualisasi dashboard interaktif.
+Proyek ini menjadi salah satu pengalaman dalam menerapkan keterampilan analisis data, khususnya dalam mengolah data mentah menjadi informasi yang lebih bermakna melalui visualisasi dashboard interaktif.
 
 ---
 
